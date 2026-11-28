@@ -198,6 +198,12 @@ const albums = [
         nameEn: "Dzongkha (Bhutan)", albumNameEn: "Himalayan Heartbeat",
         cover: "https://music.song-world.ru/Dzong_TR.jpg", 
         playerUrl: "https://music.song-world.ru/dzongkha_pulse.html"
+    },
+    { 
+    name: "Тагальский (Филиппины)", albumName: "Тагальский брейкбит", 
+    nameEn: "Tagalog (Philippines)", albumNameEn: "Tagalog Breakbeat: B-Boy Legacy",
+    cover: "https://music.song-world.ru/TagalogTR.jpg", 
+    playerUrl: "https://music.song-world.ru/tagalog.html"
     }
 ];
 
