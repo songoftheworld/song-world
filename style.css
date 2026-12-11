@@ -331,6 +331,21 @@ footer {
     }
 }
 
+/* Адаптация заголовка Изумрудной книги для телефонов */
+@media (max-width: 700px) {
+    #emerald-title {
+        font-size: 2.5rem !important; /* Уменьшаем размер */
+        letter-spacing: 6px !important; /* Уменьшаем расстояние между буквами */
+    }
+}
+
+@media (max-width: 500px) {
+    #emerald-title {
+        font-size: 1.8rem !important; /* Ещё меньше для узких экранов */
+        letter-spacing: 4px !important;
+    }
+}
+
 /* Эффект наведения для кнопок соцсетей в Изумрудной книге */
 .emerald-links a:hover {
     background: #50C878 !important;
