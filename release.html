@@ -80,31 +80,13 @@
             margin-top: 5px;
             letter-spacing: 1px;
         }
-        .radio-link {
-            display: block;
-            padding: 15px 25px;
-            border-radius: 25px;
-            text-decoration: none;
-            font-size: 1rem;
-            font-weight: bold;
-            transition: all 0.3s ease;
-            letter-spacing: 1px;
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-            color: #e0e0e0;
-            margin-bottom: 30px;
-        }
-        .radio-link:hover {
-            background: rgba(255, 255, 255, 0.15);
-            border-color: #e0e0e0;
-            transform: translateY(-3px);
-        }
         .form-box {
             background: rgba(255, 255, 255, 0.03);
             border: 1px solid rgba(80, 200, 120, 0.3);
             border-radius: 20px;
             padding: 25px;
             text-align: left;
+            margin-bottom: 30px;
         }
         .form-box h2 {
             color: #50C878;
@@ -151,6 +133,24 @@
             color: #061224;
             box-shadow: 0 0 25px rgba(80, 200, 120, 0.6);
         }
+        .radio-link {
+            display: block;
+            padding: 15px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            letter-spacing: 1px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #e0e0e0;
+        }
+        .radio-link:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: #e0e0e0;
+            transform: translateY(-3px);
+        }
         @media (max-width: 500px) {
             h1 { font-size: 1.4rem; }
             .container { padding: 30px 20px; }
@@ -186,11 +186,9 @@
             </div>
         </div>
 
-        <a href="https://song-world.ru/public/pesnya-mira" target="_blank" class="radio-link">📻 Radio «Song of the World»</a>
-
         <div class="form-box">
             <h2>Remind me</h2>
-            <p>Leave your email, and on the release day we'll send you a link where to listen.</p>
+            <p>Оставьте почту и в день релиза я пришлю вам ссылку, где его послушать. С уважением Алексей Роньжин.</p>
 
             <!-- ЗАМЕНИ action на свою ссылку Formspree -->
             <form action="https://formspree.io/f/ВАШ_ID" method="POST">
@@ -198,6 +196,8 @@
                 <button type="submit">Remind me</button>
             </form>
         </div>
+
+        <a href="https://song-world.ru/public/pesnya-mira" target="_blank" class="radio-link">📻 Radio «Song of the World»</a>
     </div>
 
     <script>
