@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Скоро новый релиз — Алексей Роньжин</title>
+    <title>Kisii Rain — Music of the World</title>
+
     <!-- Yandex.Metrika counter -->
     <script type="text/javascript">
         (function(m,e,t,r,i,k,a){
@@ -16,6 +17,7 @@
     </script>
     <noscript><div><img src="https://mc.yandex.ru/watch/114252329" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
     <!-- /Yandex.Metrika counter -->
+
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -38,30 +40,6 @@
             padding: 40px 30px;
             box-shadow: 0 0 40px rgba(255, 215, 0, 0.1);
             backdrop-filter: blur(10px);
-            position: relative;
-        }
-        .lang-switch {
-            position: absolute;
-            top: 20px;
-            right: 20px;
-            display: flex;
-            gap: 10px;
-            z-index: 10;
-        }
-        .lang-switch button {
-            background: none;
-            border: 1px solid #FFD700;
-            color: #FFD700;
-            padding: 5px 12px;
-            border-radius: 5px;
-            cursor: pointer;
-            font-family: 'Georgia', serif;
-            font-weight: bold;
-            transition: all 0.3s ease;
-        }
-        .lang-switch button:hover {
-            background: #FFD700;
-            color: #061224;
         }
         .release-image {
             width: 100%;
@@ -71,17 +49,10 @@
             box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
         }
         h1 {
-            font-size: 2rem;
+            font-size: 1.8rem;
             color: #FFD700;
             text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
             margin-bottom: 10px;
-            letter-spacing: 3px;
-        }
-        .subtitle {
-            font-size: 1.1rem;
-            color: #50C878;
-            font-style: italic;
-            margin-bottom: 30px;
             letter-spacing: 2px;
         }
         .countdown {
@@ -109,12 +80,7 @@
             margin-top: 5px;
             letter-spacing: 1px;
         }
-        .links {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-        }
-        .links a {
+        .radio-link {
             display: block;
             padding: 15px 25px;
             border-radius: 25px;
@@ -123,42 +89,70 @@
             font-weight: bold;
             transition: all 0.3s ease;
             letter-spacing: 1px;
-        }
-        .vk {
-            background: rgba(80, 200, 120, 0.1);
-            border: 1px solid #50C878;
-            color: #50C878;
-        }
-        .vk:hover {
-            background: #50C878;
-            color: #061224;
-            box-shadow: 0 0 25px rgba(80, 200, 120, 0.6);
-            transform: translateY(-3px);
-        }
-        .book {
-            background: rgba(255, 215, 0, 0.1);
-            border: 1px solid #FFD700;
-            color: #FFD700;
-        }
-        .book:hover {
-            background: #FFD700;
-            color: #061224;
-            box-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
-            transform: translateY(-3px);
-        }
-        .radio {
             background: rgba(255, 255, 255, 0.05);
             border: 1px solid rgba(255, 255, 255, 0.3);
             color: #e0e0e0;
+            margin-bottom: 30px;
         }
-        .radio:hover {
+        .radio-link:hover {
             background: rgba(255, 255, 255, 0.15);
             border-color: #e0e0e0;
             transform: translateY(-3px);
         }
+        .form-box {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(80, 200, 120, 0.3);
+            border-radius: 20px;
+            padding: 25px;
+            text-align: left;
+        }
+        .form-box h2 {
+            color: #50C878;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .form-box p {
+            color: #a0a0a0;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        .form-box input[type="email"] {
+            width: 100%;
+            padding: 15px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(80, 200, 120, 0.4);
+            border-radius: 25px;
+            color: #e0e0e0;
+            font-size: 1rem;
+            outline: none;
+            margin-bottom: 15px;
+        }
+        .form-box input[type="email"]:focus {
+            border-color: #50C878;
+            box-shadow: 0 0 15px rgba(80, 200, 120, 0.3);
+        }
+        .form-box button {
+            width: 100%;
+            padding: 15px 25px;
+            border-radius: 25px;
+            border: 1px solid #50C878;
+            background: rgba(80, 200, 120, 0.1);
+            color: #50C878;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            letter-spacing: 1px;
+        }
+        .form-box button:hover {
+            background: #50C878;
+            color: #061224;
+            box-shadow: 0 0 25px rgba(80, 200, 120, 0.6);
+        }
         @media (max-width: 500px) {
-            h1 { font-size: 1.5rem; letter-spacing: 2px; }
-            .subtitle { font-size: 1rem; }
+            h1 { font-size: 1.4rem; }
             .container { padding: 30px 20px; }
             .countdown { gap: 10px; }
             .countdown-item { padding: 10px 15px; min-width: 60px; }
@@ -168,41 +162,45 @@
 </head>
 <body>
     <div class="container">
-        <div class="lang-switch">
-            <button id="btn-ru" onclick="switchLanguage('ru')">RU</button>
-            <button id="btn-en" onclick="switchLanguage('en')">EN</button>
-        </div>
-        <!-- Картинка релиза: замени путь на свою -->
-        <img src="https://music.song-world.ru/Kisii_Rain_album.jpg" alt="Release Cover" class="release-image">
-        <h1 id="title">СКОРО НОВЫЙ РЕЛИЗ!</h1>
-        <p class="subtitle" id="subtitle">Алексей Роньжин — «Песня Мира»</p>
+        <!-- Картинка релиза. Замени путь на свою, если нужно -->
+        <img src="https://music.song-world.ru/Kisii_Rain_album.jpg" alt="Kisii Rain. Music of the World. The Kiss of Rain" class="release-image">
+
+        <h1>SOON NEW RELEASE!</h1>
+
         <div class="countdown">
             <div class="countdown-item">
                 <div class="countdown-number" id="days">0</div>
-                <div class="countdown-label" id="label-days">ДНЕЙ</div>
+                <div class="countdown-label">DAYS</div>
             </div>
             <div class="countdown-item">
                 <div class="countdown-number" id="hours">0</div>
-                <div class="countdown-label" id="label-hours">ЧАСОВ</div>
+                <div class="countdown-label">HOURS</div>
             </div>
             <div class="countdown-item">
                 <div class="countdown-number" id="minutes">0</div>
-                <div class="countdown-label" id="label-minutes">МИНУТ</div>
+                <div class="countdown-label">MINUTES</div>
             </div>
             <div class="countdown-item">
                 <div class="countdown-number" id="seconds">0</div>
-                <div class="countdown-label" id="label-seconds">СЕКУНД</div>
+                <div class="countdown-label">SECONDS</div>
             </div>
         </div>
-        <div class="links">
-            <a href="https://vk.ru/playlist_neuromusic" target="_blank" class="vk" id="link-vk">🎵 ВКонтакте</a>
-            <a href="https://songoftheworld.github.io/song-world/" target="_blank" class="book" id="link-book">📖 Золотая книга</a>
-            <a href="https://song-world.ru/public/pesnya-mira" target="_blank" class="radio" id="link-radio">📻 Радио «Песня Мира»</a>
+
+        <a href="https://song-world.ru/public/pesnya-mira" target="_blank" class="radio-link">📻 Radio «Song of the World»</a>
+
+        <div class="form-box">
+            <h2>Remind me</h2>
+            <p>Leave your email, and on the release day we'll send you a link where to listen.</p>
+
+            <!-- ЗАМЕНИ action на свою ссылку Formspree -->
+            <form action="https://formspree.io/f/ВАШ_ID" method="POST">
+                <input type="email" name="email" placeholder="Your email" required>
+                <button type="submit">Remind me</button>
+            </form>
         </div>
     </div>
 
     <script>
-        // Установи дату релиза: 25 декабря 2026 года, 00:00:00
         const targetDate = new Date('2026-12-25T00:00:00').getTime();
 
         function updateCountdown() {
@@ -214,7 +212,7 @@
                 document.getElementById('hours').textContent = '0';
                 document.getElementById('minutes').textContent = '0';
                 document.getElementById('seconds').textContent = '0';
-                document.getElementById('title').textContent = 'РЕЛИЗ СОСТОЯЛСЯ!';
+                document.getElementById('title').textContent = 'RELEASE IS OUT!';
                 return;
             }
 
@@ -231,51 +229,6 @@
 
         updateCountdown();
         setInterval(updateCountdown, 1000);
-
-        // Перевод
-        const translations = {
-            ru: {
-                title: "СКОРО НОВЫЙ РЕЛИЗ!",
-                subtitle: "Алексей Роньжин — «Песня Мира»",
-                labelDays: "ДНЕЙ",
-                labelHours: "ЧАСОВ",
-                labelMinutes: "МИНУТ",
-                labelSeconds: "СЕКУНД",
-                vk: "🎵 ВКонтакте",
-                book: "📖 Золотая книга",
-                radio: "📻 Радио «Песня Мира»"
-            },
-            en: {
-                title: "NEW RELEASE COMING SOON!",
-                subtitle: "Alexey Ronzhin — «Song of the World»",
-                labelDays: "DAYS",
-                labelHours: "HOURS",
-                labelMinutes: "MINUTES",
-                labelSeconds: "SECONDS",
-                vk: "🎵 VK",
-                book: "📖 The Golden Book",
-                radio: "📻 Radio «Song of the World»"
-            }
-        };
-
-        let currentLang = 'ru';
-
-        function switchLanguage(lang) {
-            currentLang = lang;
-            const t = translations[lang];
-            document.getElementById('title').textContent = t.title;
-            document.getElementById('subtitle').textContent = t.subtitle;
-            document.getElementById('label-days').textContent = t.labelDays;
-            document.getElementById('label-hours').textContent = t.labelHours;
-            document.getElementById('label-minutes').textContent = t.labelMinutes;
-            document.getElementById('label-seconds').textContent = t.labelSeconds;
-            document.getElementById('link-vk').textContent = t.vk;
-            document.getElementById('link-book').textContent = t.book;
-            document.getElementById('link-radio').textContent = t.radio;
-        }
-
-        // Инициализация
-        switchLanguage('ru');
     </script>
 </body>
 </html>
