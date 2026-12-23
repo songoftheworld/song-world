@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kisii Rain — Music of the World</title>
+
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+        (function(m,e,t,r,i,k,a){
+            m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+            m[i].l=1*new Date();
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+        })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114252329', 'ym');
+        ym(114252329, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/114252329" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- /Yandex.Metrika counter -->
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: radial-gradient(circle at center, #0a1628 0%, #061224 100%);
+            color: #e0e0e0;
+            font-family: 'Georgia', serif;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            border-radius: 30px;
+            padding: 40px 30px;
+            box-shadow: 0 0 40px rgba(255, 215, 0, 0.1);
+            backdrop-filter: blur(10px);
+        }
+        .release-image {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+        }
+        h1 {
+            font-size: 1.8rem;
+            color: #FFD700;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+        .countdown {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+        .countdown-item {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            border-radius: 15px;
+            padding: 15px 20px;
+            min-width: 80px;
+        }
+        .countdown-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #FFD700;
+            text-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+        }
+        .countdown-label {
+            font-size: 0.8rem;
+            color: #a0a0a0;
+            margin-top: 5px;
+            letter-spacing: 1px;
+        }
+        .form-box {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(80, 200, 120, 0.3);
+            border-radius: 20px;
+            padding: 25px;
+            text-align: left;
+            margin-bottom: 30px;
+        }
+        .form-box h2 {
+            color: #50C878;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .form-box p {
+            color: #a0a0a0;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        .form-box input[type="email"] {
+            width: 100%;
+            padding: 15px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(80, 200, 120, 0.4);
+            border-radius: 25px;
+            color: #e0e0e0;
+            font-size: 1rem;
+            outline: none;
+            margin-bottom: 15px;
+        }
+        .form-box input[type="email"]:focus {
+            border-color: #50C878;
+            box-shadow: 0 0 15px rgba(80, 200, 120, 0.3);
+        }
+        .form-box button {
+            width: 100%;
+            padding: 15px 25px;
+            border-radius: 25px;
+            border: 1px solid #50C878;
+            background: rgba(80, 200, 120, 0.1);
+            color: #50C878;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            letter-spacing: 1px;
+        }
+        .form-box button:hover {
+            background: #50C878;
+            color: #061224;
+            box-shadow: 0 0 25px rgba(80, 200, 120, 0.6);
+        }
+        .radio-link {
+            display: block;
+            padding: 15px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            letter-spacing: 1px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #e0e0e0;
+        }
+        .radio-link:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: #e0e0e0;
+            transform: translateY(-3px);
+        }
+        @media (max-width: 500px) {
+            h1 { font-size: 1.4rem; }
+            .container { padding: 30px 20px; }
+            .countdown { gap: 10px; }
+            .countdown-item { padding: 10px 15px; min-width: 60px; }
+            .countdown-number { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Картинка релиза. Замени путь на свою, если нужно -->
+        <img src="AaEqKJTGCx24xcFp96Lq8lB6QSTojCq6U-v1drVe5g5D7bW965bI6dg.jpg?quality=95&crop=0,0,750,750&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,750x750&from=bu&u=t_gpx8gafZtjBlXmEqcr8MmBLuyrQiIw0s2exE8B4mU&cs=750x0" alt="Kisii Rain. Music of the World. The Kiss of Rain" class="release-image">
+
+        <h1>SOON NEW RELEASE!</h1>
+
+        <div class="countdown">
+            <div class="countdown-item">
+                <div class="countdown-number" id="days">0</div>
+                <div class="countdown-label">DAYS</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-number" id="hours">0</div>
+                <div class="countdown-label">HOURS</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-number" id="minutes">0</div>
+                <div class="countdown-label">MINUTES</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-number" id="seconds">0</div>
+                <div class="countdown-label">SECONDS</div>
+            </div>
+        </div>
+
+             <div class="form-box">
+             <h2>Leave your email and on the release day I will send you a link where to listen. Best regards, Alexey Ronzhin.</h2>
+
+            <!-- ЗАМЕНИ action на свою ссылку Formspree -->
+            <form action="https://formspree.io/f/mnpvvddo" method="POST">
+                <input type="email" name="email" placeholder="Your email" required>
+                <button type="submit">Remind me</button>
+            </form>
+        </div>
+
+        <a href="https://song-world.ru/public/pesnya-mira" target="_blank" class="radio-link">📻 Radio «Song of the World»</a>
+    </div>
+
+    <script>
+        const targetDate = new Date('2026-12-29T00:00:00').getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            if (distance < 0) {
+                document.getElementById('days').textContent = '0';
+                document.getElementById('hours').textContent = '0';
+                document.getElementById('minutes').textContent = '0';
+                document.getElementById('seconds').textContent = '0';
+                document.getElementById('title').textContent = 'RELEASE IS OUT!';
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById('days').textContent = days;
+            document.getElementById('hours').textContent = hours;
+            document.getElementById('minutes').textContent = minutes;
+            document.getElementById('seconds').textContent = seconds;
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+    </script>
+</body>
+</html>
