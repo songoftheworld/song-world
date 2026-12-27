@@ -185,7 +185,7 @@ const albums = [
         name: "Гусии (Кения)", albumName: "Поцелуй дождя", 
         nameEn: "Gusii (Kenya)", albumNameEn: "Kisii Rain",
         cover: "https://music.song-world.ru/Kisii_Rain_album.jpg", 
-        playerUrl: "https://music.song-world.ru/kisii_rain.html"
+        playerUrl: "https://band.link/ldbfb"
     },
     { 
         name: "Бамбара (Мали)", albumName: "Карнавал джаза", 
