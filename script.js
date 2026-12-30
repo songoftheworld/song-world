@@ -200,10 +200,10 @@ const albums = [
         playerUrl: "https://music.song-world.ru/dzongkha_pulse.html"
     },
     { 
-    name: "Тагальский (Филиппины)", albumName: "Тагальский брейкбит", 
-    nameEn: "Tagalog (Philippines)", albumNameEn: "Tagalog Breakbeat: B-Boy Legacy",
-    cover: "https://music.song-world.ru/TagalogTR.jpg", 
-    playerUrl: "https://band.link/x5cfw"
+        name: "Тагальский (Филиппины)", albumName: "Тагальский брейкбит", 
+        nameEn: "Tagalog (Philippines)", albumNameEn: "Tagalog Breakbeat: B-Boy Legacy",
+        cover: "https://music.song-world.ru/TagalogTR.jpg", 
+        playerUrl: "https://band.link/x5cfw"
     }
 ];
 
