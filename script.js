@@ -201,7 +201,7 @@ const albums = [
     },
     { 
         name: "Тагальский (Филиппины)", albumName: "Тагальский брейкбит", 
-        nameEn: "Tagalog (Philippines)", albumNameEn: "Tagalog Breakbeat: B-Boy Legacy",
+        nameEn: "Tagalog (Philippines)", albumNameEn: "Tagalog Groove",
         cover: "https://music.song-world.ru/TagalogTR.jpg", 
         playerUrl: "https://band.link/x5cfw"
     }
