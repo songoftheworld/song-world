@@ -208,7 +208,7 @@ const albums = [
     { 
         name: "Чокто (США)", albumName: "Дух свободы", 
         nameEn: "Choctaw (USA)", albumNameEn: "Spirit of Freedom",
-        cover: "cover: "Choctaw750.jpg"", 
+        cover: "Choctaw750.jpg", 
         playerUrl: "https://band.link/e5sbi"
     }
 ];
