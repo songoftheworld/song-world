@@ -204,7 +204,13 @@ const albums = [
         nameEn: "Tagalog (Philippines)", albumNameEn: "Tagalog Groove",
         cover: "https://music.song-world.ru/TagalogTR.jpg", 
         playerUrl: "https://band.link/x5cfw"
-    }
+    },
+    { 
+        name: "Чокто (США)", albumName: "Дух свободы", 
+        nameEn: "Choctaw (USA)", albumNameEn: "Spirit of Freedom",
+        cover: "https://music.song-world.ru/Choctaw750.jpg", 
+        playerUrl: "https://band.link/e5sbi"
+}
 ];
 
 const translations = {
