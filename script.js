@@ -210,7 +210,7 @@ const albums = [
         nameEn: "Choctaw (USA)", albumNameEn: "Spirit of Freedom",
         cover: "https://music.song-world.ru/Choctaw750.jpg", 
         playerUrl: "https://band.link/e5sbi"
-}
+    }
 ];
 
 const translations = {
